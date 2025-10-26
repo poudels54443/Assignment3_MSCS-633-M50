@@ -37,19 +37,6 @@ python -m spacy download en_core_web_sm
 # 4. Run initial migrations
 python manage.py migrate
 
-Project Structure
-Assignment3/
-├── manage.py
-├── chatproj/
-│   ├── __init__.py
-│   ├── settings.py
-│   ├── urls.py
-│   └── wsgi.py
-└── chatapp/
-    └── management/
-        └── commands/
-            └── chatbot_cli.py   ← main chatbot command file
-
 How to Run the Chatbot
 # (optional) reset the bot's database
 python manage.py chatbot_cli --reset
@@ -78,5 +65,3 @@ Initializes a ChatterBot with basic adapters.
 Trains the bot with greetings and small-talk examples.
 
 Provides a simple input loop for real-time chatting.
-
-Includes comments explaining each section of the code.
